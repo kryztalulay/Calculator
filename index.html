@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="card">
+    <p class="label">Calculator</p>
+
+    <div class="inputs">
+      <input type="number" id="n1" placeholder="0" />
+      <input type="number" id="n2" placeholder="0" />
+    </div>
+
+    <div class="ops">
+      <button class="op" id="btnAdd">+</button>
+      <button class="op" id="btnSubtract">−</button>
+      <button class="op" id="btnMultiply">×</button>
+      <button class="op" id="btnDivide">÷</button>
+    </div>
+
+    <div class="result-wrap">
+      <span class="result-label">Result</span>
+      <span class="result" id="result">—</span>
+    </div>
+
+    <button class="clear" id="btnClear">Clear</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
